@@ -1,0 +1,8 @@
+# Local Cursor install of this skill (do not ship into other projects via install.sh)
+.cursor/
+
+.DS_Store
+
+# Python test and interpreter artifacts
+__pycache__/
+*.py[cod]
